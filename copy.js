@@ -1,1 +1,0 @@
-document.querySelectorAll("button[data-copy]").forEach(function(b){if(!navigator.clipboard)return;var l=b.textContent;b.hidden=false;b.addEventListener("click",function(){navigator.clipboard.writeText(b.getAttribute("data-copy")).then(function(){b.textContent=b.getAttribute("data-done");setTimeout(function(){b.textContent=l},2000)})})});
